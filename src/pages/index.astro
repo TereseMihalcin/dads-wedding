@@ -37,18 +37,11 @@ import '../styles/global.css';
 					<form action="/rsvp" method="post" data-netlify="true" name="rsvp">
 						<div class="mb-3">
 							<label for="name" class="form-label">Name(s)</label>
-							<input type="text" class="form-control" id="name" name="name" required>
+							<input type="text" class="form-control" id="name" name="name" required />
 						</div>
 						<div class="mb-3">
 							<label for="attending" class="form-label pe-2">How many people will be attending?</label>
-							<select class="form-select" id="attending" name="attending" required>
-								<option value="">Select an option</option>
-								<option value="1">1</option>
-								<option value="2">2</option>
-								<option value="3">3</option>
-								<option value="4">4</option>
-								<option value="5">5</option>
-							</select>
+							<input type="number" class="form-control" id="attending" name="attending" placeholder="1" min="1" max="5" required />
 						</div>
 						<button type="submit" class="btn btn-primary">Submit RSVP</button>
 					</form>
