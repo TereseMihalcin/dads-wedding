@@ -1,4 +1,40 @@
 ---
+import '../styles/global.css';
+
+// import { isRegistered, registerUser } from "../data/users.astro";
+// import { isValidEmail } from "../utils/isValidEmail.astro";
+
+// export const prerender = false; // Not needed in 'server' mode
+
+// const errors = { username: "", email: "", password: "" };
+// if (Astro.request.method === "POST") {
+//   try {
+//     const data = await Astro.request.formData();
+//     const name = data.get("username");
+//     const email = data.get("email");
+//     const password = data.get("password");
+//     if (typeof name !== "string" || name.length < 1) {
+//       errors.username += "Please enter a username. ";
+//     }
+//     if (typeof email !== "string" || !isValidEmail(email)) {
+//       errors.email += "Email is not valid. ";
+//     } else if (await isRegistered(email)) {
+//       errors.email += "Email is already registered. ";
+//     }
+//     if (typeof password !== "string" || password.length < 6) {
+//       errors.password += "Password must be at least 6 characters. ";
+//     }
+//     const hasErrors = Object.values(errors).some(msg => msg);
+//     if (!hasErrors) {
+//       await registerUser({name, email, password});
+//       return Astro.redirect("/login");
+//     }
+//   } catch (error) {
+//     if (error instanceof Error) {
+//       console.error(error.message);
+//     }
+//   }
+// }
 ---
 
 <html lang="en">
@@ -12,7 +48,35 @@
 		<title>Wedding Ceremony of Lori and Ezra</title>
 	</head>
 	<body>
-		<h1>Wedding Ceremony of Lori and Ezra</h1>
+		<div class="d-flex justify-content-around mt-5">
+			<h1 class="header">Wedding Ceremony of Lori and Ezra</h1>
+
+			<!-- form -->
+			 <div>
+				<h2>RSVP</h2>
+				<form action="/rsvp" method="post" data-netlify="true" name="rsvp">
+					<div class="mb-3">
+						<label for="name" class="form-label">Name</label>
+						<input type="text" class="form-control" id="name" name="name" required>
+					</div>
+					<div class="mb-3">
+						<label for="attending" class="form-label pe-2">How many people will be attending?</label>
+						<select class="form-select" id="attending" name="attending" required>
+							<option value="">Select an option</option>
+							<option value="1">1</option>
+							<option value="2">2</option>
+							<option value="3">3</option>
+							<option value="4">4</option>
+							<option value="5">5</option>
+						</select>
+					</div>
+					<button type="submit" class="btn btn-primary">Submit RSVP</button>
+				</form>
+
+			 </div>
+			
+		</div>
+		
 	</body>
 
 	<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
