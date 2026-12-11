@@ -1,10 +1,47 @@
-body {
-    background-color: #f3f5de;
+:root {
+    --font-color: #4a4a4a;
+    --background-color: #f3f5de;
+    --accent-color: #d4af37;
+    --primary-font: 'Dancing Script', cursive;
+    --secondary-font: 'Roboto', sans-serif;
 }
-h1.header {
+
+body {
+    background-color: var(--background-color);
+}
+.header {
+    margin-top: 3rem;
+}
+.header h1 {
     text-align: left;
-    font-family: 'Dancing Script', cursive;
-    font-size: 4rem;
-    color: #4a4a4a;
+    font-family: var(--primary-font);
+    font-size: 6rem;
+    color: var(--font-color);
+    line-height: 1;
     margin-top: 2rem;
+}
+.header h2 {
+    text-align: left;
+    font-family: var(--primary-font);
+    font-size: 3rem;
+    color: var(--font-color);
+}
+.rsvp.container {
+    margin-top: 8rem;
+    max-width: 600px;
+}
+.form-card {
+    max-width: 600px;
+    background-color: #fdfdf3;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.rsvp-form {
+    max-width: 600px;
+}
+.rsvp-form h2 {
+    font-size: 2rem;
+    color: var(--font-color);
+    font-family: var(--secondary-font);
 }
