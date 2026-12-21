@@ -1,5 +1,7 @@
 ---
 import '../styles/global.css';
+import image from '../images/homepage-pic.jpg';
+import { Image } from 'astro:assets';
 ---
 
 <html lang="en">
@@ -13,39 +15,39 @@ import '../styles/global.css';
 		<title>Wedding Ceremony of Lori and Ezra</title>
 	</head>
 	<body>
-		<div class="d-flex justify-content-around align-items-end header">
+		<div class="d-flex justify-content-around align-items-center header gap-3">
 			<div>
 				<h2>Wedding Ceremony of</h2>
 				<h1>Lori and Ezra</h1>
-			</div>
-			<div>
+				<hr>
 				<h2>May 22, 2027</h2>
 				<h2>3:00 PM</h2>
+			</div>
+			<div>
+				<Image src={image} alt="Lori and Ezra" style="max-width: 100%; height: auto; max-height: 400px; width: auto; padding: 10px;"/>
 			</div>
 			
 			
 		</div>
 
 		<!-- form -->
-		 <div class="container rsvp">
-			 <div class="rsvp-form">
-				<h2 class="mb-4">RSVP</h2>
-				<div class="form-card">
-					<div class="mb-5">
-						<p>We are excited to celebrate our special day with you! Please RSVP below to let us know if you will be attending our wedding ceremony. Your response is greatly appreciated.</p>
-					</div>
-					<form action="/rsvp" method="post" data-netlify="true" name="rsvp">
-						<div class="mb-3">
-							<label for="name" class="form-label">Name(s)</label>
-							<input type="text" class="form-control" id="name" name="name" required />
-						</div>
-						<div class="mb-3">
-							<label for="attending" class="form-label pe-2">How many people will be attending?</label>
-							<input type="number" class="form-control" id="attending" name="attending" placeholder="1" min="1" max="5" required />
-						</div>
-						<button type="submit" class="btn btn-primary">Submit RSVP</button>
-					</form>
+		 <div class="container-fluid rsvp d-flex justify-content-center align-items-center">
+			<div class="form-card">
+			<h2 class="mb-4">RSVP</h2>
+				<div class="mb-5">
+					<p>We are excited to celebrate our special day with you! Please RSVP below to let us know if you will be attending our wedding ceremony. Your response is greatly appreciated.</p>
 				</div>
+				<form action="/rsvp" method="post" data-netlify="true" name="rsvp">
+					<div class="mb-3">
+						<label for="name" class="form-label">Name(s)</label>
+						<input type="text" class="form-control" id="name" name="name" required />
+					</div>
+					<div class="mb-3">
+						<label for="attending" class="form-label pe-2">How many people will be attending?</label>
+						<input type="number" class="form-control" id="attending" name="attending" placeholder="1" min="1" max="5" required />
+					</div>
+					<button type="submit" class="btn btn-primary">Submit RSVP</button>
+				</form>
 			</div>
 		</div>
 		

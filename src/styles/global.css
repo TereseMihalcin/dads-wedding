@@ -46,19 +46,18 @@ body {
     font-size: 3rem;
     color: var(--font-color);
 }
-.rsvp.container {
-    margin-top: 8rem;
-    max-width: 600px;
+.rsvp.container-fluid {
+    margin-top: 7rem;
+    background-image: url('/Onyx001_1K-JPG_Color.jpg') !important;
+    background-size: cover !important;
 }
 .form-card {
     max-width: 600px;
     background-color: #fdfdf3;
     padding: 2rem;
-    border-radius: 8px;
+    border-radius: 10px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-}
-.rsvp-form {
-    max-width: 600px;
+    margin: 5rem auto;
 }
 .rsvp-form h2 {
     font-size: 2rem;
