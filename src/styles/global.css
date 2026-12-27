@@ -1,13 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
 :root {
     --font-color: #4a4a4a;
     --background-color: #f3f5de;
     --accent-color: #d4af37;
     --primary-font: 'Dancing Script', cursive;
-    --secondary-font: 'Roboto', sans-serif;
+    --secondary-font: 'Roboto Condensed', sans-serif;
 }
 
 body {
-    background-color: var(--background-color);
+    background-color: var(--background-color) !important;
 }
 .header {
     margin-top: 3rem;
@@ -25,6 +27,10 @@ body {
     }
     .header h2 {
         font-size: 2rem !important;
+        text-align: center !important;
+    }
+    .header h3 {
+        font-size: 1.25rem !important;
         text-align: center !important;
     }
 
@@ -46,6 +52,26 @@ body {
     font-size: 3rem;
     color: var(--font-color);
 }
+.header h3 {
+    text-align: left;
+    font-family: var(--primary-font);
+    font-size: 2.5rem;
+    color: var(--font-color);
+}
+.header h2.date {
+    text-align: left;
+    font-size: 2.5rem;
+    font-family: var(--secondary-font);
+    font-weight: 300;
+}
+.header h3.date {
+    text-align: left;
+    font-family: var(--secondary-font);
+    font-size: 2rem;
+    color: var(--font-color);
+    font-weight: 300;
+}
+
 .rsvp.container-fluid {
     margin-top: 7rem;
     background-image: url('/Onyx001_1K-JPG_Color.jpg') !important;
@@ -59,8 +85,19 @@ body {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     margin: 5rem auto;
 }
+@media (prefers-color-scheme: dark) {
+    .form-card {
+        background-color: #515151;
+    }
+}
 .rsvp-form h2 {
     font-size: 2rem;
     color: var(--font-color);
     font-family: var(--secondary-font);
+}
+.registry {
+    font-family: var(--secondary-font);
+}
+nav.navbar {
+    padding: 1rem 1rem;
 }
